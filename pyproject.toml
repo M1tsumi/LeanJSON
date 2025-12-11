@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leanjson"
+version = "0.1.0"
+description = "High-performance JSON parser/serializer for Python"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Your Name"}]
+keywords = ["json", "parser", "serializer", "performance"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.urls]
+"Homepage" = "https://github.com/M1tsumi/LeanJSON"
+"Source" = "https://github.com/M1tsumi/LeanJSON"
+"Issues" = "https://github.com/M1tsumi/LeanJSON/issues"
+
+[project.scripts]
+leanjson-bench = "leanjson.benchmarks:main"
